@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables (SENSITIVE - never commit)
+.env
+.env.local
+.env.*.local
+
+# Config files with secrets
+config.local.py
+secrets.py
+*.key
+
+# Logs
+*.log
+nexuswork.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# NexusWork specific
+.nexus_config/config.json
+*.bak
+*.tmp
+
+# Build outputs
+dist/
+build/
+*.exe
